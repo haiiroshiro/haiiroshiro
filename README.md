@@ -1,4 +1,4 @@
-## Hey! I'm Maggie c:
+## Hey there! I'm Maggie <3
 
 <!--
 **haiiroshiro/haiiroshiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
